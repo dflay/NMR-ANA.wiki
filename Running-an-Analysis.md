@@ -20,6 +20,8 @@ The **Run Range** field is where the user sets the runs to analyze.  Enter the d
    - Phase Fit: Use a Hilbert Transform to determine the phase of the signal as a function of time
      and fit the phase as a function of time to obtain the frequency.
 
+   Currently, the **Time Fit** and **Hilbert Transform** methods are not available, but will be in the future. 
+
    The **Offset Correction Order** field corresponds to the voltage offset correction to be applied to the
    data.  The pull-down menu gives the options of 0--4.  The values are as follows:
 
