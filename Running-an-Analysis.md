@@ -10,6 +10,8 @@ The **Run Range** field is where the user sets the runs to analyze.  Enter the d
 
    This will tell the C++ code to analyze runs 1, 4, 5, 6, 7, 8, 9, 10, and 17.
 
+The fields **Start Time** and **End Time** indicate what time window the code will use to analyze the data.  A pull-down menu denotes the units (microseconds, milliseconds, or seconds).  
+
    Under the **Analysis Options** section, there are check boxes for **Zero Crossing**, **Time Fit** and
    **Phase Fit**, each of which corresponds to a different analysis method.  Check the analysis type you
    would like the code to perform on the data.  The user may choose to use all options.  The options are
