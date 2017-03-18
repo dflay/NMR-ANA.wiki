@@ -8,7 +8,7 @@ The **Run Range** field is where the user sets the runs to analyze.  Enter the d
 
    > 1,4,5-10,17
 
-   This will tell the C++ code to analyze runs 1, 4, 5, 6, 7, 8, 9, 10 and 17.
+   This will tell the C++ code to analyze runs 1, 4, 5, 6, 7, 8, 9, 10, and 17.
 
    Under the **Analysis Options** section, there are check boxes for **Zero Crossing**, **Time Fit** and
    **Phase Fit**, each of which corresponds to a different analysis method.  Check the analysis type you
